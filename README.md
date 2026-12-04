@@ -1,0 +1,4 @@
+- student's name: Dumitrescu Andrei-Bogdan
+- course name: Bioinformatics
+- professor's name: Paul Aurelian Gagniuc
+- faculty: FILS UPB

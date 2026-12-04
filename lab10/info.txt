@@ -1,0 +1,11 @@
+s1 = AGCTAAGATC
+s2 = CGCTACAACTGGTAC
+
+for each s1,s2 we calculate each letter's frequency for a group of 2 letters: how many AGs over As then GCs over Gs and so on and make a table of these frequencies.
+values added on a row will always some up to 1
+then we make the logaritmic matrix like the last lab with pseudocounts for division by 0
+
+then for a sequence T = CATGCTAATCCGTA...
+we plot a graph that looks like a trend with the score as one column => likelihood matrix
+
+
